@@ -9,7 +9,7 @@ namespace D1B7
 		{
 				/*
 				 Router = if path.existence else  404
-				 */
+				*/
 
 				public static async void Dispatch(HttpListenerContext context)
 				{
@@ -24,19 +24,6 @@ namespace D1B7
 									await	HttpErrors.NotFound(context);
 										break;
 						}
-				}
-		}
-		internal class HttpErrors
-		{
-				public static async  Task NotFound(HttpListenerContext context)
-				{
-						context.Response.StatusCode = 404;
-						context.Response.ContentType = "text/html;charset=utf-8";
-						byte[] rpt = await File.ReadAllBytesAsync(
-								Path.Combine(AppConfig.ErrorViewFolder, "404.html"));
-						context.Response.ContentLength64 = rpt.Length;
-						await context.Response.OutputStream.WriteAsync(rpt, 0, rpt.Length);
-						context.Response.Close();
 				}
 		}
 }

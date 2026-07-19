@@ -6,7 +6,7 @@
 				public static readonly string MediaFolder = Path.Combine(RootPath, "Media");
 				public static readonly string ThumbsFolder = Path.Combine(MediaFolder, ".thumbs");
 				public static readonly string DownloadsFolder = Path.Combine(RootPath, "Downloads");
-				public static readonly string ErrorViewFolder = Path.Combine(RootPath, "Views","Errors");
+				public static readonly string ViewFolder = Path.Combine(RootPath, "Views");
 
 				public const string Prefix = "http://localhost:8000/";
 				

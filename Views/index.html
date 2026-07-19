@@ -3,8 +3,11 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta name="description" content="Mi Servidor de música local - Galería de canciones" />
-    <title>Mi Servidor · Tu Biblioteca</title>
+    <meta
+      name="description"
+      content="Mi Servidor de música local - Galería de canciones"
+    />
+    <title> Servidor ·  Biblioteca</title>
 
     <!-- Bootstrap CSS 5.3 -->
     <link
@@ -27,10 +30,13 @@
          APP LAYOUT (sidebar + main + player)
          ============================================= -->
     <div class="app-layout">
-
       <!-- ======= SIDEBAR ======= -->
-      <aside class="sidebar" id="sidebar" role="navigation" aria-label="Menú principal">
-
+      <aside
+        class="sidebar"
+        id="sidebar"
+        role="navigation"
+        aria-label="Menú principal"
+      >
         <!-- Logo -->
         <a class="sidebar-logo" href="/index" aria-label="Inicio - Mi Servidor">
           <div class="sidebar-logo-icon" aria-hidden="true">
@@ -46,45 +52,96 @@
         <ul class="sidebar-nav" role="list">
           <li class="sidebar-nav-item active" role="listitem">
             <a href="/index" id="nav-biblioteca" aria-current="page">
-              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-                <path d="M11.03 3.22a.75.75 0 0 1 1.06-.02l7.5 7.5a.75.75 0 0 1-1.06 1.06L12 4.81 5.47 11.77a.75.75 0 0 1-1.06-1.06l6.62-7.49Z"/>
-                <path d="M12 5.432l8.159 8.159c.03.03.06.058.091.086v6.198c0 1.035-.84 1.875-1.875 1.875H15a.75.75 0 0 1-.75-.75v-4.5a.75.75 0 0 0-.75-.75h-3a.75.75 0 0 0-.75.75V21a.75.75 0 0 1-.75.75H5.625a1.875 1.875 0 0 1-1.875-1.875v-6.198a.75.75 0 0 1 .091-.086L12 5.432Z"/>
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                viewBox="0 0 24 24"
+                fill="currentColor"
+                aria-hidden="true"
+              >
+                <path
+                  d="M11.03 3.22a.75.75 0 0 1 1.06-.02l7.5 7.5a.75.75 0 0 1-1.06 1.06L12 4.81 5.47 11.77a.75.75 0 0 1-1.06-1.06l6.62-7.49Z"
+                />
+                <path
+                  d="M12 5.432l8.159 8.159c.03.03.06.058.091.086v6.198c0 1.035-.84 1.875-1.875 1.875H15a.75.75 0 0 1-.75-.75v-4.5a.75.75 0 0 0-.75-.75h-3a.75.75 0 0 0-.75.75V21a.75.75 0 0 1-.75.75H5.625a1.875 1.875 0 0 1-1.875-1.875v-6.198a.75.75 0 0 1 .091-.086L12 5.432Z"
+                />
               </svg>
               Biblioteca
             </a>
           </li>
           <li class="sidebar-nav-item" role="listitem">
             <a href="/descargas" id="nav-descargas">
-              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-                <path fill-rule="evenodd" d="M12 2.25a.75.75 0 0 1 .75.75v11.69l3.22-3.22a.75.75 0 1 1 1.06 1.06l-4.5 4.5a.75.75 0 0 1-1.06 0l-4.5-4.5a.75.75 0 1 1 1.06-1.06l3.22 3.22V3a.75.75 0 0 1 .75-.75Zm-9 13.5a.75.75 0 0 1 .75.75v2.25a1.5 1.5 0 0 0 1.5 1.5h13.5a1.5 1.5 0 0 0 1.5-1.5V16.5a.75.75 0 0 1 1.5 0v2.25a3 3 0 0 1-3 3H5.25a3 3 0 0 1-3-3V16.5a.75.75 0 0 1 .75-.75Z" clip-rule="evenodd"/>
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                viewBox="0 0 24 24"
+                fill="currentColor"
+                aria-hidden="true"
+              >
+                <path
+                  fill-rule="evenodd"
+                  d="M12 2.25a.75.75 0 0 1 .75.75v11.69l3.22-3.22a.75.75 0 1 1 1.06 1.06l-4.5 4.5a.75.75 0 0 1-1.06 0l-4.5-4.5a.75.75 0 1 1 1.06-1.06l3.22 3.22V3a.75.75 0 0 1 .75-.75Zm-9 13.5a.75.75 0 0 1 .75.75v2.25a1.5 1.5 0 0 0 1.5 1.5h13.5a1.5 1.5 0 0 0 1.5-1.5V16.5a.75.75 0 0 1 1.5 0v2.25a3 3 0 0 1-3 3H5.25a3 3 0 0 1-3-3V16.5a.75.75 0 0 1 .75-.75Z"
+                  clip-rule="evenodd"
+                />
               </svg>
               Descargas
             </a>
           </li>
           <li class="sidebar-nav-item" role="listitem">
             <a href="#" id="nav-almacenamiento">
-              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-                <path d="M21 6.375c0 2.692-4.03 4.875-9 4.875S3 9.067 3 6.375 7.03 1.5 12 1.5s9 2.183 9 4.875Z"/>
-                <path d="M12 12.75c2.685 0 5.19-.586 7.078-1.609a8.283 8.283 0 0 0 1.897-1.384c.016.121.025.244.025.368C21 12.817 16.97 15 12 15s-9-2.183-9-4.875c0-.124.009-.247.025-.368a8.285 8.285 0 0 0 1.897 1.384C5.81 12.164 8.315 12.75 11 12.75h1Z"/>
-                <path d="M12 16.5c2.685 0 5.19-.586 7.078-1.609a8.282 8.282 0 0 0 1.897-1.384c.016.121.025.244.025.368 0 2.692-4.03 4.875-9 4.875s-9-2.183-9-4.875c0-.124.009-.247.025-.368a8.284 8.284 0 0 0 1.897 1.384C5.81 15.914 8.315 16.5 11 16.5h1Z"/>
-                <path d="M12 20.25c2.685 0 5.19-.586 7.078-1.609a8.282 8.282 0 0 0 1.897-1.384c.016.121.025.244.025.368 0 2.692-4.03 4.875-9 4.875s-9-2.183-9-4.875c0-.124.009-.247.025-.368a8.284 8.284 0 0 0 1.897 1.384C5.81 19.914 8.315 20.25 11 20.25h1Z"/>
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                viewBox="0 0 24 24"
+                fill="currentColor"
+                aria-hidden="true"
+              >
+                <path
+                  d="M21 6.375c0 2.692-4.03 4.875-9 4.875S3 9.067 3 6.375 7.03 1.5 12 1.5s9 2.183 9 4.875Z"
+                />
+                <path
+                  d="M12 12.75c2.685 0 5.19-.586 7.078-1.609a8.283 8.283 0 0 0 1.897-1.384c.016.121.025.244.025.368C21 12.817 16.97 15 12 15s-9-2.183-9-4.875c0-.124.009-.247.025-.368a8.285 8.285 0 0 0 1.897 1.384C5.81 12.164 8.315 12.75 11 12.75h1Z"
+                />
+                <path
+                  d="M12 16.5c2.685 0 5.19-.586 7.078-1.609a8.282 8.282 0 0 0 1.897-1.384c.016.121.025.244.025.368 0 2.692-4.03 4.875-9 4.875s-9-2.183-9-4.875c0-.124.009-.247.025-.368a8.284 8.284 0 0 0 1.897 1.384C5.81 15.914 8.315 16.5 11 16.5h1Z"
+                />
+                <path
+                  d="M12 20.25c2.685 0 5.19-.586 7.078-1.609a8.282 8.282 0 0 0 1.897-1.384c.016.121.025.244.025.368 0 2.692-4.03 4.875-9 4.875s-9-2.183-9-4.875c0-.124.009-.247.025-.368a8.284 8.284 0 0 0 1.897 1.384C5.81 19.914 8.315 20.25 11 20.25h1Z"
+                />
               </svg>
               Almacenamiento
             </a>
           </li>
           <li class="sidebar-nav-item" role="listitem">
             <a href="#" id="nav-clientes">
-              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-                <path fill-rule="evenodd" d="M8.25 6.75a3.75 3.75 0 1 1 7.5 0 3.75 3.75 0 0 1-7.5 0ZM15.75 9.75a3 3 0 1 1 6 0 3 3 0 0 1-6 0ZM2.25 9.75a3 3 0 1 1 6 0 3 3 0 0 1-6 0ZM6.31 15.117A6.745 6.745 0 0 1 12 12a6.745 6.745 0 0 1 6.709 7.498.75.75 0 0 1-.372.568A12.696 12.696 0 0 1 12 21.75c-2.305 0-4.47-.612-6.337-1.684a.75.75 0 0 1-.372-.568 6.787 6.787 0 0 1 1.019-4.38Z" clip-rule="evenodd"/>
-                <path d="M5.082 14.254a8.287 8.287 0 0 0-1.308 5.135 9.687 9.687 0 0 1-1.764-.44l-.115-.04a.563.563 0 0 1-.373-.487l-.01-.121a3.75 3.75 0 0 1 3.57-4.047ZM20.226 19.389a8.287 8.287 0 0 0-1.308-5.135 3.75 3.75 0 0 1 3.57 4.047l-.01.121a.563.563 0 0 1-.373.486l-.115.04c-.567.2-1.156.349-1.764.441Z"/>
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                viewBox="0 0 24 24"
+                fill="currentColor"
+                aria-hidden="true"
+              >
+                <path
+                  fill-rule="evenodd"
+                  d="M8.25 6.75a3.75 3.75 0 1 1 7.5 0 3.75 3.75 0 0 1-7.5 0ZM15.75 9.75a3 3 0 1 1 6 0 3 3 0 0 1-6 0ZM2.25 9.75a3 3 0 1 1 6 0 3 3 0 0 1-6 0ZM6.31 15.117A6.745 6.745 0 0 1 12 12a6.745 6.745 0 0 1 6.709 7.498.75.75 0 0 1-.372.568A12.696 12.696 0 0 1 12 21.75c-2.305 0-4.47-.612-6.337-1.684a.75.75 0 0 1-.372-.568 6.787 6.787 0 0 1 1.019-4.38Z"
+                  clip-rule="evenodd"
+                />
+                <path
+                  d="M5.082 14.254a8.287 8.287 0 0 0-1.308 5.135 9.687 9.687 0 0 1-1.764-.44l-.115-.04a.563.563 0 0 1-.373-.487l-.01-.121a3.75 3.75 0 0 1 3.57-4.047ZM20.226 19.389a8.287 8.287 0 0 0-1.308-5.135 3.75 3.75 0 0 1 3.57 4.047l-.01.121a.563.563 0 0 1-.373.486l-.115.04c-.567.2-1.156.349-1.764.441Z"
+                />
               </svg>
               Clientes
             </a>
           </li>
           <li class="sidebar-nav-item" role="listitem">
             <a href="#" id="nav-configuracion">
-              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-                <path fill-rule="evenodd" d="M11.078 2.25c-.917 0-1.699.663-1.85 1.567L9.05 4.889c-.02.12-.115.26-.297.348a7.493 7.493 0 0 0-.986.57c-.166.115-.334.126-.45.083L6.3 5.508a1.875 1.875 0 0 0-2.282.819l-.922 1.597a1.875 1.875 0 0 0 .432 2.385l.84.692c.095.078.17.229.154.43a7.598 7.598 0 0 0 0 1.139c.015.2-.059.352-.153.43l-.841.692a1.875 1.875 0 0 0-.432 2.385l.922 1.597a1.875 1.875 0 0 0 2.282.818l1.019-.382c.115-.043.283-.031.45.082.312.214.641.405.985.57.182.088.277.228.297.35l.178 1.071c.151.904.933 1.567 1.85 1.567h1.844c.916 0 1.699-.663 1.85-1.567l.178-1.072c.02-.12.114-.26.297-.349.344-.165.673-.356.985-.57.167-.114.335-.125.45-.082l1.02.382a1.875 1.875 0 0 0 2.28-.819l.923-1.597a1.875 1.875 0 0 0-.432-2.385l-.84-.692c-.095-.078-.17-.229-.154-.43a7.614 7.614 0 0 0 0-1.139c-.016-.2.059-.352.153-.43l.84-.692c.708-.582.891-1.59.433-2.385l-.922-1.597a1.875 1.875 0 0 0-2.282-.818l-1.02.382c-.114.043-.282.031-.449-.083a7.49 7.49 0 0 0-.985-.57c-.183-.087-.277-.227-.297-.348l-.179-1.072a1.875 1.875 0 0 0-1.85-1.567h-1.843ZM12 15.75a3.75 3.75 0 1 0 0-7.5 3.75 3.75 0 0 0 0 7.5Z" clip-rule="evenodd"/>
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                viewBox="0 0 24 24"
+                fill="currentColor"
+                aria-hidden="true"
+              >
+                <path
+                  fill-rule="evenodd"
+                  d="M11.078 2.25c-.917 0-1.699.663-1.85 1.567L9.05 4.889c-.02.12-.115.26-.297.348a7.493 7.493 0 0 0-.986.57c-.166.115-.334.126-.45.083L6.3 5.508a1.875 1.875 0 0 0-2.282.819l-.922 1.597a1.875 1.875 0 0 0 .432 2.385l.84.692c.095.078.17.229.154.43a7.598 7.598 0 0 0 0 1.139c.015.2-.059.352-.153.43l-.841.692a1.875 1.875 0 0 0-.432 2.385l.922 1.597a1.875 1.875 0 0 0 2.282.818l1.019-.382c.115-.043.283-.031.45.082.312.214.641.405.985.57.182.088.277.228.297.35l.178 1.071c.151.904.933 1.567 1.85 1.567h1.844c.916 0 1.699-.663 1.85-1.567l.178-1.072c.02-.12.114-.26.297-.349.344-.165.673-.356.985-.57.167-.114.335-.125.45-.082l1.02.382a1.875 1.875 0 0 0 2.28-.819l.923-1.597a1.875 1.875 0 0 0-.432-2.385l-.84-.692c-.095-.078-.17-.229-.154-.43a7.614 7.614 0 0 0 0-1.139c-.016-.2.059-.352.153-.43l.84-.692c.708-.582.891-1.59.433-2.385l-.922-1.597a1.875 1.875 0 0 0-2.282-.818l-1.02.382c-.114.043-.282.031-.449-.083a7.49 7.49 0 0 0-.985-.57c-.183-.087-.277-.227-.297-.348l-.179-1.072a1.875 1.875 0 0 0-1.85-1.567h-1.843ZM12 15.75a3.75 3.75 0 1 0 0-7.5 3.75 3.75 0 0 0 0 7.5Z"
+                  clip-rule="evenodd"
+                />
               </svg>
               Configuración
             </a>
@@ -96,8 +153,15 @@
           <p class="sidebar-stats-label">Estadísticas</p>
 
           <div class="stat-item">
-            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
-              <path d="M18 3a1 1 0 0 0-1.196-.98l-10 2A1 1 0 0 0 6 5v9.114A4.369 4.369 0 0 0 5 14c-1.657 0-3 .895-3 2s1.343 2 3 2 3-.895 3-2V7.82l8-1.6v5.894A4.37 4.37 0 0 0 15 12c-1.657 0-3 .895-3 2s1.343 2 3 2 3-.895 3-2V3Z"/>
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              viewBox="0 0 20 20"
+              fill="currentColor"
+              aria-hidden="true"
+            >
+              <path
+                d="M18 3a1 1 0 0 0-1.196-.98l-10 2A1 1 0 0 0 6 5v9.114A4.369 4.369 0 0 0 5 14c-1.657 0-3 .895-3 2s1.343 2 3 2 3-.895 3-2V7.82l8-1.6v5.894A4.37 4.37 0 0 0 15 12c-1.657 0-3 .895-3 2s1.343 2 3 2 3-.895 3-2V3Z"
+              />
             </svg>
             <div class="stat-item-info">
               <strong id="stat-songs">{{TOTAL_SONGS}}</strong>
@@ -106,21 +170,48 @@
           </div>
 
           <div class="stat-item">
-            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
-              <path d="M3 3.5A1.5 1.5 0 0 1 4.5 2h6.879a1.5 1.5 0 0 1 1.06.44l4.122 4.12A1.5 1.5 0 0 1 17 7.622V16.5a1.5 1.5 0 0 1-1.5 1.5h-11A1.5 1.5 0 0 1 3 16.5v-13Z"/>
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              viewBox="0 0 20 20"
+              fill="currentColor"
+              aria-hidden="true"
+            >
+              <path
+                d="M3 3.5A1.5 1.5 0 0 1 4.5 2h6.879a1.5 1.5 0 0 1 1.06.44l4.122 4.12A1.5 1.5 0 0 1 17 7.622V16.5a1.5 1.5 0 0 1-1.5 1.5h-11A1.5 1.5 0 0 1 3 16.5v-13Z"
+              />
             </svg>
             <div class="stat-item-info">
               <strong id="stat-storage-used">{{STORAGE_USED}} GB</strong>
               <small>de 40 GB usados</small>
-              <div class="storage-bar" role="progressbar" aria-valuenow="{{STORAGE_PCT}}" aria-valuemin="0" aria-valuemax="100" aria-label="Almacenamiento usado">
-                <div class="storage-bar-fill" id="storage-fill" style="width: {{STORAGE_PCT}}%;"></div>
+              <div
+                class="storage-bar"
+                role="progressbar"
+                aria-valuenow="{{STORAGE_PCT}}"
+                aria-valuemin="0"
+                aria-valuemax="100"
+                aria-label="Almacenamiento usado"
+              >
+                <div
+                  class="storage-bar-fill"
+                  id="storage-fill"
+                  style="width: {{STORAGE_PCT}}%;"
+                ></div>
               </div>
             </div>
           </div>
 
           <div class="stat-item">
-            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
-              <path fill-rule="evenodd" d="M10 9a3 3 0 1 0 0-6 3 3 0 0 0 0 6Zm-7 9a7 7 0 1 1 14 0H3Z" clip-rule="evenodd"/>
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              viewBox="0 0 20 20"
+              fill="currentColor"
+              aria-hidden="true"
+            >
+              <path
+                fill-rule="evenodd"
+                d="M10 9a3 3 0 1 0 0-6 3 3 0 0 0 0 6Zm-7 9a7 7 0 1 1 14 0H3Z"
+                clip-rule="evenodd"
+              />
             </svg>
             <div class="stat-item-info">
               <strong id="stat-clients">{{CLIENTS_CONNECTED}} / 2</strong>
@@ -131,19 +222,31 @@
 
         <!-- Server status -->
         <div class="sidebar-server-status">
-          <p><span class="status-dot" aria-hidden="true"></span><strong>Servidor corriendo</strong></p>
+          <p>
+            <span class="status-dot" aria-hidden="true"></span
+            ><strong>Servidor corriendo</strong>
+          </p>
           <p id="server-ip">IP Local: {{SERVER_IP}}</p>
         </div>
       </aside>
 
       <!-- ======= MAIN CONTENT ======= -->
       <main class="main-content" id="main-content" role="main">
-
         <!-- Top bar -->
         <div class="topbar" role="search">
           <div class="topbar-search">
-            <svg class="topbar-search-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
-              <path fill-rule="evenodd" d="M9 3.5a5.5 5.5 0 1 0 0 11 5.5 5.5 0 0 0 0-11ZM2 9a7 7 0 1 1 12.452 4.391l3.328 3.329a.75.75 0 1 1-1.06 1.06l-3.329-3.328A7 7 0 0 1 2 9Z" clip-rule="evenodd"/>
+            <svg
+              class="topbar-search-icon"
+              xmlns="http://www.w3.org/2000/svg"
+              viewBox="0 0 20 20"
+              fill="currentColor"
+              aria-hidden="true"
+            >
+              <path
+                fill-rule="evenodd"
+                d="M9 3.5a5.5 5.5 0 1 0 0 11 5.5 5.5 0 0 0 0-11ZM2 9a7 7 0 1 1 12.452 4.391l3.328 3.329a.75.75 0 1 1-1.06 1.06l-3.329-3.328A7 7 0 0 1 2 9Z"
+                clip-rule="evenodd"
+              />
             </svg>
             <input
               type="search"
@@ -154,9 +257,23 @@
               aria-label="Buscar canciones"
             />
           </div>
-          <a href="/descargas" class="btn-primary-custom" id="btn-go-download" aria-label="Descargar nueva canción">
-            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor" width="16" height="16" aria-hidden="true">
-              <path d="M10.75 4.75a.75.75 0 0 0-1.5 0v4.5h-4.5a.75.75 0 0 0 0 1.5h4.5v4.5a.75.75 0 0 0 1.5 0v-4.5h4.5a.75.75 0 0 0 0-1.5h-4.5v-4.5Z"/>
+          <a
+            href="/descargas"
+            class="btn-primary-custom"
+            id="btn-go-download"
+            aria-label="Descargar nueva canción"
+          >
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              viewBox="0 0 20 20"
+              fill="currentColor"
+              width="16"
+              height="16"
+              aria-hidden="true"
+            >
+              <path
+                d="M10.75 4.75a.75.75 0 0 0-1.5 0v4.5h-4.5a.75.75 0 0 0 0 1.5h4.5v4.5a.75.75 0 0 0 1.5 0v-4.5h4.5a.75.75 0 0 0 0-1.5h-4.5v-4.5Z"
+              />
             </svg>
             Descargar canción
           </a>
@@ -165,19 +282,49 @@
         <!-- Page header -->
         <div class="page-header">
           <h1 class="page-title">Tu Biblioteca</h1>
-          <p class="page-subtitle" id="songs-count-label">{{TOTAL_SONGS}} canciones en total</p>
+          <p class="page-subtitle" id="songs-count-label">
+            {{TOTAL_SONGS}} canciones en total
+          </p>
         </div>
 
         <!-- Filter bar -->
-        <div class="filter-bar" role="toolbar" aria-label="Filtros y opciones de vista">
+        <div
+          class="filter-bar"
+          role="toolbar"
+          aria-label="Filtros y opciones de vista"
+        >
           <div class="filter-tabs" role="group" aria-label="Filtrar por">
-            <button class="filter-tab active" id="filter-all"       aria-pressed="true">Todas</button>
-            <button class="filter-tab"         id="filter-recientes" aria-pressed="false">Recientes</button>
-            <button class="filter-tab"         id="filter-artistas"  aria-pressed="false">Artistas</button>
-            <button class="filter-tab"         id="filter-albumes"   aria-pressed="false">Álbumes</button>
+            <button
+              class="filter-tab active"
+              id="filter-all"
+              aria-pressed="true"
+            >
+              Todas
+            </button>
+            <button
+              class="filter-tab"
+              id="filter-recientes"
+              aria-pressed="false"
+            >
+              Recientes
+            </button>
+            <button
+              class="filter-tab"
+              id="filter-artistas"
+              aria-pressed="false"
+            >
+              Artistas
+            </button>
+            <button class="filter-tab" id="filter-albumes" aria-pressed="false">
+              Álbumes
+            </button>
           </div>
           <div class="filter-bar-right">
-            <select class="sort-select" id="sort-select" aria-label="Ordenar por">
+            <select
+              class="sort-select"
+              id="sort-select"
+              aria-label="Ordenar por"
+            >
               <option value="date_desc">Ordenar por: Fecha (desc)</option>
               <option value="date_asc">Fecha (asc)</option>
               <option value="name_az">Nombre (A-Z)</option>
@@ -185,14 +332,48 @@
               <option value="artist">Artista</option>
               <option value="duration">Duración</option>
             </select>
-            <button class="view-btn active" id="btn-view-grid" title="Vista cuadrícula" aria-pressed="true" aria-label="Vista cuadrícula">
-              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor" width="16" height="16" aria-hidden="true">
-                <path fill-rule="evenodd" d="M4.25 2A2.25 2.25 0 0 0 2 4.25v2.5A2.25 2.25 0 0 0 4.25 9h2.5A2.25 2.25 0 0 0 9 6.75v-2.5A2.25 2.25 0 0 0 6.75 2h-2.5Zm0 9A2.25 2.25 0 0 0 2 13.25v2.5A2.25 2.25 0 0 0 4.25 18h2.5A2.25 2.25 0 0 0 9 15.75v-2.5A2.25 2.25 0 0 0 6.75 11h-2.5Zm9-9A2.25 2.25 0 0 0 11 4.25v2.5A2.25 2.25 0 0 0 13.25 9h2.5A2.25 2.25 0 0 0 18 6.75v-2.5A2.25 2.25 0 0 0 15.75 2h-2.5Zm0 9A2.25 2.25 0 0 0 11 13.25v2.5A2.25 2.25 0 0 0 13.25 18h2.5A2.25 2.25 0 0 0 18 15.75v-2.5A2.25 2.25 0 0 0 15.75 11h-2.5Z" clip-rule="evenodd"/>
+            <button
+              class="view-btn active"
+              id="btn-view-grid"
+              title="Vista cuadrícula"
+              aria-pressed="true"
+              aria-label="Vista cuadrícula"
+            >
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                viewBox="0 0 20 20"
+                fill="currentColor"
+                width="16"
+                height="16"
+                aria-hidden="true"
+              >
+                <path
+                  fill-rule="evenodd"
+                  d="M4.25 2A2.25 2.25 0 0 0 2 4.25v2.5A2.25 2.25 0 0 0 4.25 9h2.5A2.25 2.25 0 0 0 9 6.75v-2.5A2.25 2.25 0 0 0 6.75 2h-2.5Zm0 9A2.25 2.25 0 0 0 2 13.25v2.5A2.25 2.25 0 0 0 4.25 18h2.5A2.25 2.25 0 0 0 9 15.75v-2.5A2.25 2.25 0 0 0 6.75 11h-2.5Zm9-9A2.25 2.25 0 0 0 11 4.25v2.5A2.25 2.25 0 0 0 13.25 9h2.5A2.25 2.25 0 0 0 18 6.75v-2.5A2.25 2.25 0 0 0 15.75 2h-2.5Zm0 9A2.25 2.25 0 0 0 11 13.25v2.5A2.25 2.25 0 0 0 13.25 18h2.5A2.25 2.25 0 0 0 18 15.75v-2.5A2.25 2.25 0 0 0 15.75 11h-2.5Z"
+                  clip-rule="evenodd"
+                />
               </svg>
             </button>
-            <button class="view-btn" id="btn-view-list" title="Vista lista" aria-pressed="false" aria-label="Vista lista">
-              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor" width="16" height="16" aria-hidden="true">
-                <path fill-rule="evenodd" d="M2 4.75A.75.75 0 0 1 2.75 4h14.5a.75.75 0 0 1 0 1.5H2.75A.75.75 0 0 1 2 4.75ZM2 10a.75.75 0 0 1 .75-.75h14.5a.75.75 0 0 1 0 1.5H2.75A.75.75 0 0 1 2 10Zm0 5.25a.75.75 0 0 1 .75-.75h14.5a.75.75 0 0 1 0 1.5H2.75a.75.75 0 0 1-.75-.75Z" clip-rule="evenodd"/>
+            <button
+              class="view-btn"
+              id="btn-view-list"
+              title="Vista lista"
+              aria-pressed="false"
+              aria-label="Vista lista"
+            >
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                viewBox="0 0 20 20"
+                fill="currentColor"
+                width="16"
+                height="16"
+                aria-hidden="true"
+              >
+                <path
+                  fill-rule="evenodd"
+                  d="M2 4.75A.75.75 0 0 1 2.75 4h14.5a.75.75 0 0 1 0 1.5H2.75A.75.75 0 0 1 2 4.75ZM2 10a.75.75 0 0 1 .75-.75h14.5a.75.75 0 0 1 0 1.5H2.75A.75.75 0 0 1 2 10Zm0 5.25a.75.75 0 0 1 .75-.75h14.5a.75.75 0 0 1 0 1.5H2.75a.75.75 0 0 1-.75-.75Z"
+                  clip-rule="evenodd"
+                />
               </svg>
             </button>
           </div>
@@ -200,7 +381,11 @@
 
         <!-- ===== SONGS GRID ===== -->
         <!-- El backend reemplaza {{SONGS}} con las tarjetas generadas -->
-        <section class="songs-grid" id="songs-grid" aria-label="Galería de canciones">
+        <section
+          class="songs-grid"
+          id="songs-grid"
+          aria-label="Galería de canciones"
+        >
           {{SONGS}}
         </section>
 
@@ -232,82 +417,242 @@
           </div>
         </article>
         -->
-
-      </main><!-- /main-content -->
+      </main>
+      <!-- /main-content -->
 
       <!-- ======= PLAYER ======= -->
-      <footer class="player" id="player" role="region" aria-label="Reproductor de música">
-
+      <footer
+        class="player"
+        id="player"
+        role="region"
+        aria-label="Reproductor de música"
+      >
         <!-- Song info -->
         <div class="player-song-info">
-          <div class="player-thumb-placeholder" id="player-thumb-wrap" aria-hidden="true">
-            <i class="bi bi-music-note" style="color:var(--color-primary);"></i>
+          <div
+            class="player-thumb-placeholder"
+            id="player-thumb-wrap"
+            aria-hidden="true"
+          >
+            <i class="bi bi-music-note" style="color: var(--color-primary)"></i>
           </div>
           <!-- Cuando hay canción activa se reemplaza por:
           <img class="player-thumb" id="player-thumb" src="/thumb/cancion" alt="Portada de Canción" />
           -->
           <div class="player-song-text">
             <p class="player-song-title" id="player-title">Ninguna canción</p>
-            <p class="player-song-artist" id="player-artist">Selecciona una canción</p>
+            <p class="player-song-artist" id="player-artist">
+              Selecciona una canción
+            </p>
           </div>
-          <button class="btn-like" id="btn-like" aria-label="Marcar como favorita" aria-pressed="false">
-            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor" width="18" height="18" aria-hidden="true">
-              <path d="m9.653 16.915-.005-.003-.019-.01a20.759 20.759 0 0 1-1.162-.682 22.045 22.045 0 0 1-2.582-2.09c-1.069-1.099-2.14-2.493-2.77-3.998C2.45 9.02 2.25 7.84 2.5 6.757c.51-2.199 2.5-3.757 4.75-3.757a5.25 5.25 0 0 1 2.75.767A5.25 5.25 0 0 1 12.75 3c2.25 0 4.24 1.558 4.75 3.757.25 1.083.05 2.263-.515 3.375-.63 1.505-1.701 2.9-2.77 3.998a22.048 22.048 0 0 1-2.582 2.09 20.766 20.766 0 0 1-1.181.692l-.019.01-.004.002-.002.001a.75.75 0 0 1-.696 0l-.002-.001Z"/>
+          <button
+            class="btn-like"
+            id="btn-like"
+            aria-label="Marcar como favorita"
+            aria-pressed="false"
+          >
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              viewBox="0 0 20 20"
+              fill="currentColor"
+              width="18"
+              height="18"
+              aria-hidden="true"
+            >
+              <path
+                d="m9.653 16.915-.005-.003-.019-.01a20.759 20.759 0 0 1-1.162-.682 22.045 22.045 0 0 1-2.582-2.09c-1.069-1.099-2.14-2.493-2.77-3.998C2.45 9.02 2.25 7.84 2.5 6.757c.51-2.199 2.5-3.757 4.75-3.757a5.25 5.25 0 0 1 2.75.767A5.25 5.25 0 0 1 12.75 3c2.25 0 4.24 1.558 4.75 3.757.25 1.083.05 2.263-.515 3.375-.63 1.505-1.701 2.9-2.77 3.998a22.048 22.048 0 0 1-2.582 2.09 20.766 20.766 0 0 1-1.181.692l-.019.01-.004.002-.002.001a.75.75 0 0 1-.696 0l-.002-.001Z"
+              />
             </svg>
           </button>
         </div>
 
         <!-- Center controls -->
         <div class="player-center">
-          <div class="player-controls" role="group" aria-label="Controles de reproducción">
-            <button class="ctrl-btn" id="btn-shuffle" title="Aleatorio" aria-label="Modo aleatorio" aria-pressed="false">
-              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor" width="18" height="18" aria-hidden="true">
-                <path fill-rule="evenodd" d="M15.312 11.424a5.5 5.5 0 0 1-9.201 2.466l-.312-.311h2.433a.75.75 0 0 0 0-1.5H3.989a.75.75 0 0 0-.75.75v4.242a.75.75 0 0 0 1.5 0v-2.43l.31.31a7 7 0 0 0 11.712-3.138.75.75 0 0 0-1.449-.39Zm1.23-3.723a.75.75 0 0 0 .219-.53V2.929a.75.75 0 0 0-1.5 0V5.36l-.31-.31A7 7 0 0 0 3.239 8.188a.75.75 0 1 0 1.448.389A5.5 5.5 0 0 1 13.89 6.11l.311.31h-2.432a.75.75 0 0 0 0 1.5h4.243a.75.75 0 0 0 .53-.219Z" clip-rule="evenodd"/>
+          <div
+            class="player-controls"
+            role="group"
+            aria-label="Controles de reproducción"
+          >
+            <button
+              class="ctrl-btn"
+              id="btn-shuffle"
+              title="Aleatorio"
+              aria-label="Modo aleatorio"
+              aria-pressed="false"
+            >
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                viewBox="0 0 20 20"
+                fill="currentColor"
+                width="18"
+                height="18"
+                aria-hidden="true"
+              >
+                <path
+                  fill-rule="evenodd"
+                  d="M15.312 11.424a5.5 5.5 0 0 1-9.201 2.466l-.312-.311h2.433a.75.75 0 0 0 0-1.5H3.989a.75.75 0 0 0-.75.75v4.242a.75.75 0 0 0 1.5 0v-2.43l.31.31a7 7 0 0 0 11.712-3.138.75.75 0 0 0-1.449-.39Zm1.23-3.723a.75.75 0 0 0 .219-.53V2.929a.75.75 0 0 0-1.5 0V5.36l-.31-.31A7 7 0 0 0 3.239 8.188a.75.75 0 1 0 1.448.389A5.5 5.5 0 0 1 13.89 6.11l.311.31h-2.432a.75.75 0 0 0 0 1.5h4.243a.75.75 0 0 0 .53-.219Z"
+                  clip-rule="evenodd"
+                />
               </svg>
             </button>
-            <button class="ctrl-btn" id="btn-prev" title="Anterior" aria-label="Canción anterior">
-              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor" width="22" height="22" aria-hidden="true">
-                <path d="M7.712 4.819A1.5 1.5 0 0 1 10 6.095v2.973c.104-.131.234-.248.389-.344l6.323-3.905A1.5 1.5 0 0 1 19 6.095v7.81a1.5 1.5 0 0 1-2.288 1.276l-6.323-3.905a1.503 1.503 0 0 1-.389-.344v2.973a1.5 1.5 0 0 1-2.288 1.276l-6.323-3.905a1.5 1.5 0 0 1 0-2.552l6.323-3.905Z"/>
+            <button
+              class="ctrl-btn"
+              id="btn-prev"
+              title="Anterior"
+              aria-label="Canción anterior"
+            >
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                viewBox="0 0 20 20"
+                fill="currentColor"
+                width="22"
+                height="22"
+                aria-hidden="true"
+              >
+                <path
+                  d="M7.712 4.819A1.5 1.5 0 0 1 10 6.095v2.973c.104-.131.234-.248.389-.344l6.323-3.905A1.5 1.5 0 0 1 19 6.095v7.81a1.5 1.5 0 0 1-2.288 1.276l-6.323-3.905a1.503 1.503 0 0 1-.389-.344v2.973a1.5 1.5 0 0 1-2.288 1.276l-6.323-3.905a1.5 1.5 0 0 1 0-2.552l6.323-3.905Z"
+                />
               </svg>
             </button>
-            <button class="ctrl-btn ctrl-btn-play" id="btn-play-pause" title="Reproducir / Pausar" aria-label="Reproducir" aria-pressed="false">
+            <button
+              class="ctrl-btn ctrl-btn-play"
+              id="btn-play-pause"
+              title="Reproducir / Pausar"
+              aria-label="Reproducir"
+              aria-pressed="false"
+            >
               <!-- Ícono Play (default) -->
-              <svg id="icon-play" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor" width="20" height="20" aria-hidden="true">
-                <path fill-rule="evenodd" d="M2 10a8 8 0 1 1 16 0 8 8 0 0 1-16 0Zm6.39-2.908a.75.75 0 0 1 .766.027l3.5 2.25a.75.75 0 0 1 0 1.262l-3.5 2.25A.75.75 0 0 1 8 12.25v-4.5a.75.75 0 0 1 .39-.658Z" clip-rule="evenodd"/>
+              <svg
+                id="icon-play"
+                xmlns="http://www.w3.org/2000/svg"
+                viewBox="0 0 20 20"
+                fill="currentColor"
+                width="20"
+                height="20"
+                aria-hidden="true"
+              >
+                <path
+                  fill-rule="evenodd"
+                  d="M2 10a8 8 0 1 1 16 0 8 8 0 0 1-16 0Zm6.39-2.908a.75.75 0 0 1 .766.027l3.5 2.25a.75.75 0 0 1 0 1.262l-3.5 2.25A.75.75 0 0 1 8 12.25v-4.5a.75.75 0 0 1 .39-.658Z"
+                  clip-rule="evenodd"
+                />
               </svg>
               <!-- Ícono Pause (se muestra cuando está reproduciendo) -->
-              <svg id="icon-pause" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor" width="20" height="20" aria-hidden="true" style="display:none;">
-                <path fill-rule="evenodd" d="M2 10a8 8 0 1 1 16 0 8 8 0 0 1-16 0Zm5-2.25A.75.75 0 0 1 7.75 7h.5a.75.75 0 0 1 .75.75v4.5a.75.75 0 0 1-.75.75h-.5A.75.75 0 0 1 7 12.25v-4.5Zm4 0a.75.75 0 0 1 .75-.75h.5a.75.75 0 0 1 .75.75v4.5a.75.75 0 0 1-.75.75h-.5a.75.75 0 0 1-.75-.75v-4.5Z" clip-rule="evenodd"/>
+              <svg
+                id="icon-pause"
+                xmlns="http://www.w3.org/2000/svg"
+                viewBox="0 0 20 20"
+                fill="currentColor"
+                width="20"
+                height="20"
+                aria-hidden="true"
+                style="display: none"
+              >
+                <path
+                  fill-rule="evenodd"
+                  d="M2 10a8 8 0 1 1 16 0 8 8 0 0 1-16 0Zm5-2.25A.75.75 0 0 1 7.75 7h.5a.75.75 0 0 1 .75.75v4.5a.75.75 0 0 1-.75.75h-.5A.75.75 0 0 1 7 12.25v-4.5Zm4 0a.75.75 0 0 1 .75-.75h.5a.75.75 0 0 1 .75.75v4.5a.75.75 0 0 1-.75.75h-.5a.75.75 0 0 1-.75-.75v-4.5Z"
+                  clip-rule="evenodd"
+                />
               </svg>
             </button>
-            <button class="ctrl-btn" id="btn-next" title="Siguiente" aria-label="Siguiente canción">
-              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor" width="22" height="22" aria-hidden="true">
-                <path d="M3.288 4.819A1.5 1.5 0 0 0 1 6.095v7.81a1.5 1.5 0 0 0 2.288 1.276l6.323-3.905c.155-.096.285-.213.389-.344v2.973a1.5 1.5 0 0 0 2.288 1.276l6.323-3.905a1.5 1.5 0 0 0 0-2.552l-6.323-3.905A1.5 1.5 0 0 0 10 6.095v2.973a1.503 1.503 0 0 0-.389-.344L3.288 4.82Z"/>
+            <button
+              class="ctrl-btn"
+              id="btn-next"
+              title="Siguiente"
+              aria-label="Siguiente canción"
+            >
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                viewBox="0 0 20 20"
+                fill="currentColor"
+                width="22"
+                height="22"
+                aria-hidden="true"
+              >
+                <path
+                  d="M3.288 4.819A1.5 1.5 0 0 0 1 6.095v7.81a1.5 1.5 0 0 0 2.288 1.276l6.323-3.905c.155-.096.285-.213.389-.344v2.973a1.5 1.5 0 0 0 2.288 1.276l6.323-3.905a1.5 1.5 0 0 0 0-2.552l-6.323-3.905A1.5 1.5 0 0 0 10 6.095v2.973a1.503 1.503 0 0 0-.389-.344L3.288 4.82Z"
+                />
               </svg>
             </button>
-            <button class="ctrl-btn" id="btn-repeat" title="Repetir" aria-label="Repetir" aria-pressed="false">
-              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor" width="18" height="18" aria-hidden="true">
-                <path d="M7.712 4.819A1.5 1.5 0 0 1 10 6.095v2.973a1.5 1.5 0 0 1-2.288 1.276l-.31-.191v5.347A2.5 2.5 0 0 0 9.9 18h.2A2.5 2.5 0 0 0 12.6 15.5v-9a4 4 0 0 0-4-4h-1a4 4 0 0 0-3.83 2.836.75.75 0 0 0 1.44.427A2.5 2.5 0 0 1 7.6 4h.112a1.5 1.5 0 0 1 0 .819Z"/>
+            <button
+              class="ctrl-btn"
+              id="btn-repeat"
+              title="Repetir"
+              aria-label="Repetir"
+              aria-pressed="false"
+            >
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                viewBox="0 0 20 20"
+                fill="currentColor"
+                width="18"
+                height="18"
+                aria-hidden="true"
+              >
+                <path
+                  d="M7.712 4.819A1.5 1.5 0 0 1 10 6.095v2.973a1.5 1.5 0 0 1-2.288 1.276l-.31-.191v5.347A2.5 2.5 0 0 0 9.9 18h.2A2.5 2.5 0 0 0 12.6 15.5v-9a4 4 0 0 0-4-4h-1a4 4 0 0 0-3.83 2.836.75.75 0 0 0 1.44.427A2.5 2.5 0 0 1 7.6 4h.112a1.5 1.5 0 0 1 0 .819Z"
+                />
               </svg>
             </button>
           </div>
 
           <!-- Progress bar -->
-          <div class="player-progress" role="group" aria-label="Progreso de la canción">
-            <span class="player-time" id="player-current-time" aria-label="Tiempo actual">0:00</span>
-            <div class="progress-track" id="progress-track" role="slider" aria-label="Posición de reproducción" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
+          <div
+            class="player-progress"
+            role="group"
+            aria-label="Progreso de la canción"
+          >
+            <span
+              class="player-time"
+              id="player-current-time"
+              aria-label="Tiempo actual"
+              >0:00</span
+            >
+            <div
+              class="progress-track"
+              id="progress-track"
+              role="slider"
+              aria-label="Posición de reproducción"
+              aria-valuemin="0"
+              aria-valuemax="100"
+              aria-valuenow="0"
+            >
               <div class="progress-fill" id="progress-fill"></div>
             </div>
-            <span class="player-time" id="player-duration" aria-label="Duración total">0:00</span>
+            <span
+              class="player-time"
+              id="player-duration"
+              aria-label="Duración total"
+              >0:00</span
+            >
           </div>
         </div>
 
         <!-- Right controls -->
-        <div class="player-right" role="group" aria-label="Controles de volumen">
+        <div
+          class="player-right"
+          role="group"
+          aria-label="Controles de volumen"
+        >
           <div class="volume-group">
-            <button class="ctrl-btn" id="btn-mute" title="Silenciar" aria-label="Silenciar" style="width:28px;height:28px;">
-              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor" width="18" height="18" aria-hidden="true">
-                <path d="M10.5 3.75a.75.75 0 0 0-1.264-.546L5.203 7H2.667a.75.75 0 0 0-.7.48A6.985 6.985 0 0 0 1.5 10c0 .887.165 1.737.468 2.52.111.29.39.48.7.48h2.535l4.033 3.796a.75.75 0 0 0 1.264-.546V3.75ZM13.5 4.771a.75.75 0 0 1 1.06.053A11.217 11.217 0 0 1 17.25 10c0 1.989-.52 3.858-1.435 5.477a.75.75 0 1 1-1.312-.732A9.718 9.718 0 0 0 15.75 10a9.718 9.718 0 0 0-1.247-4.745.75.75 0 0 1 .053-1.06l-.056.576ZM15.81 7.03a.75.75 0 0 1 1.046.175A7.98 7.98 0 0 1 18.25 10a7.981 7.981 0 0 1-1.393 2.795.75.75 0 1 1-1.221-.872A6.483 6.483 0 0 0 16.75 10a6.483 6.483 0 0 0-1.114-2.923.75.75 0 0 1 .175-1.047Z"/>
+            <button
+              class="ctrl-btn"
+              id="btn-mute"
+              title="Silenciar"
+              aria-label="Silenciar"
+              style="width: 28px; height: 28px"
+            >
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                viewBox="0 0 20 20"
+                fill="currentColor"
+                width="18"
+                height="18"
+                aria-hidden="true"
+              >
+                <path
+                  d="M10.5 3.75a.75.75 0 0 0-1.264-.546L5.203 7H2.667a.75.75 0 0 0-.7.48A6.985 6.985 0 0 0 1.5 10c0 .887.165 1.737.468 2.52.111.29.39.48.7.48h2.535l4.033 3.796a.75.75 0 0 0 1.264-.546V3.75ZM13.5 4.771a.75.75 0 0 1 1.06.053A11.217 11.217 0 0 1 17.25 10c0 1.989-.52 3.858-1.435 5.477a.75.75 0 1 1-1.312-.732A9.718 9.718 0 0 0 15.75 10a9.718 9.718 0 0 0-1.247-4.745.75.75 0 0 1 .053-1.06l-.056.576ZM15.81 7.03a.75.75 0 0 1 1.046.175A7.98 7.98 0 0 1 18.25 10a7.981 7.981 0 0 1-1.393 2.795.75.75 0 1 1-1.221-.872A6.483 6.483 0 0 0 16.75 10a6.483 6.483 0 0 0-1.114-2.923.75.75 0 0 1 .175-1.047Z"
+                />
               </svg>
             </button>
             <input
@@ -318,12 +663,35 @@
               max="100"
               value="80"
               aria-label="Volumen"
-              style="background: linear-gradient(to right, var(--color-primary) 80%, var(--color-border-light) 80%);"
+              style="
+                background: linear-gradient(
+                  to right,
+                  var(--color-primary) 80%,
+                  var(--color-border-light) 80%
+                );
+              "
             />
           </div>
-          <button class="ctrl-btn" id="btn-fullscreen" title="Pantalla completa" aria-label="Pantalla completa" style="width:28px;height:28px;">
-            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor" width="16" height="16" aria-hidden="true">
-              <path fill-rule="evenodd" d="M1 3.75C1 2.784 1.784 2 2.75 2h3.5a.75.75 0 0 1 0 1.5h-3.5a.25.25 0 0 0-.25.25v3.5a.75.75 0 0 1-1.5 0v-3.5Zm15 0a.25.25 0 0 0-.25-.25h-3.5a.75.75 0 0 1 0-1.5h3.5C16.216 2 17 2.784 17 3.75v3.5a.75.75 0 0 1-1.5 0v-3.5ZM1 13.25v3.5C1 17.216 1.784 18 2.75 18h3.5a.75.75 0 0 0 0-1.5h-3.5a.25.25 0 0 1-.25-.25v-3.5a.75.75 0 0 0-1.5 0Zm15.5 3.5v-3.5a.75.75 0 0 0-1.5 0v3.5a.25.25 0 0 1-.25.25h-3.5a.75.75 0 0 0 0 1.5h3.5c.966 0 1.75-.784 1.75-1.75Z" clip-rule="evenodd"/>
+          <button
+            class="ctrl-btn"
+            id="btn-fullscreen"
+            title="Pantalla completa"
+            aria-label="Pantalla completa"
+            style="width: 28px; height: 28px"
+          >
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              viewBox="0 0 20 20"
+              fill="currentColor"
+              width="16"
+              height="16"
+              aria-hidden="true"
+            >
+              <path
+                fill-rule="evenodd"
+                d="M1 3.75C1 2.784 1.784 2 2.75 2h3.5a.75.75 0 0 1 0 1.5h-3.5a.25.25 0 0 0-.25.25v3.5a.75.75 0 0 1-1.5 0v-3.5Zm15 0a.25.25 0 0 0-.25-.25h-3.5a.75.75 0 0 1 0-1.5h3.5C16.216 2 17 2.784 17 3.75v3.5a.75.75 0 0 1-1.5 0v-3.5ZM1 13.25v3.5C1 17.216 1.784 18 2.75 18h3.5a.75.75 0 0 0 0-1.5h-3.5a.25.25 0 0 1-.25-.25v-3.5a.75.75 0 0 0-1.5 0Zm15.5 3.5v-3.5a.75.75 0 0 0-1.5 0v3.5a.25.25 0 0 1-.25.25h-3.5a.75.75 0 0 0 0 1.5h3.5c.966 0 1.75-.784 1.75-1.75Z"
+                clip-rule="evenodd"
+              />
             </svg>
           </button>
         </div>
@@ -333,33 +701,85 @@
           Tu navegador no soporta HTML5 audio.
         </audio>
       </footer>
-
-    </div><!-- /app-layout -->
+    </div>
+    <!-- /app-layout -->
 
     <!-- ======= BOTTOM NAV (Mobile) ======= -->
     <nav class="bottom-nav" role="navigation" aria-label="Navegación móvil">
       <ul class="bottom-nav-items" role="list">
         <li class="bottom-nav-item active" role="listitem">
           <a href="/index" aria-current="page">
-            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M11.03 3.22a.75.75 0 0 1 1.06-.02l7.5 7.5a.75.75 0 0 1-1.06 1.06L12 4.81 5.47 11.77a.75.75 0 0 1-1.06-1.06l6.62-7.49Z"/><path d="M12 5.432l8.159 8.159v6.198a1.875 1.875 0 0 1-1.875 1.875H15a.75.75 0 0 1-.75-.75v-4.5a.75.75 0 0 0-.75-.75h-3a.75.75 0 0 0-.75.75V21a.75.75 0 0 1-.75.75H5.625A1.875 1.875 0 0 1 3.75 19.75v-6.198L12 5.432Z"/></svg>
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              viewBox="0 0 24 24"
+              fill="currentColor"
+              aria-hidden="true"
+            >
+              <path
+                d="M11.03 3.22a.75.75 0 0 1 1.06-.02l7.5 7.5a.75.75 0 0 1-1.06 1.06L12 4.81 5.47 11.77a.75.75 0 0 1-1.06-1.06l6.62-7.49Z"
+              />
+              <path
+                d="M12 5.432l8.159 8.159v6.198a1.875 1.875 0 0 1-1.875 1.875H15a.75.75 0 0 1-.75-.75v-4.5a.75.75 0 0 0-.75-.75h-3a.75.75 0 0 0-.75.75V21a.75.75 0 0 1-.75.75H5.625A1.875 1.875 0 0 1 3.75 19.75v-6.198L12 5.432Z"
+              />
+            </svg>
             Biblioteca
           </a>
         </li>
         <li class="bottom-nav-item" role="listitem">
           <a href="/descargas">
-            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M12 2.25a.75.75 0 0 1 .75.75v11.69l3.22-3.22a.75.75 0 1 1 1.06 1.06l-4.5 4.5a.75.75 0 0 1-1.06 0l-4.5-4.5a.75.75 0 1 1 1.06-1.06l3.22 3.22V3a.75.75 0 0 1 .75-.75Zm-9 13.5a.75.75 0 0 1 .75.75v2.25a1.5 1.5 0 0 0 1.5 1.5h13.5a1.5 1.5 0 0 0 1.5-1.5V16.5a.75.75 0 0 1 1.5 0v2.25a3 3 0 0 1-3 3H5.25a3 3 0 0 1-3-3V16.5a.75.75 0 0 1 .75-.75Z" clip-rule="evenodd"/></svg>
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              viewBox="0 0 24 24"
+              fill="currentColor"
+              aria-hidden="true"
+            >
+              <path
+                fill-rule="evenodd"
+                d="M12 2.25a.75.75 0 0 1 .75.75v11.69l3.22-3.22a.75.75 0 1 1 1.06 1.06l-4.5 4.5a.75.75 0 0 1-1.06 0l-4.5-4.5a.75.75 0 1 1 1.06-1.06l3.22 3.22V3a.75.75 0 0 1 .75-.75Zm-9 13.5a.75.75 0 0 1 .75.75v2.25a1.5 1.5 0 0 0 1.5 1.5h13.5a1.5 1.5 0 0 0 1.5-1.5V16.5a.75.75 0 0 1 1.5 0v2.25a3 3 0 0 1-3 3H5.25a3 3 0 0 1-3-3V16.5a.75.75 0 0 1 .75-.75Z"
+                clip-rule="evenodd"
+              />
+            </svg>
             Descargas
           </a>
         </li>
         <li class="bottom-nav-item" role="listitem">
           <a href="#">
-            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M21 6.375c0 2.692-4.03 4.875-9 4.875S3 9.067 3 6.375 7.03 1.5 12 1.5s9 2.183 9 4.875Z"/><path d="M12 12.75c2.685 0 5.19-.586 7.078-1.609a8.283 8.283 0 0 0 1.897-1.384c.016.121.025.244.025.368C21 12.817 16.97 15 12 15s-9-2.183-9-4.875c0-.124.009-.247.025-.368a8.285 8.285 0 0 0 1.897 1.384C5.81 12.164 8.315 12.75 11 12.75h1Z"/><path d="M12 16.5c2.685 0 5.19-.586 7.078-1.609a8.282 8.282 0 0 0 1.897-1.384c.016.121.025.244.025.368 0 2.692-4.03 4.875-9 4.875s-9-2.183-9-4.875c0-.124.009-.247.025-.368a8.284 8.284 0 0 0 1.897 1.384C5.81 15.914 8.315 16.5 11 16.5h1Z"/><path d="M12 20.25c2.685 0 5.19-.586 7.078-1.609a8.282 8.282 0 0 0 1.897-1.384c.016.121.025.244.025.368 0 2.692-4.03 4.875-9 4.875s-9-2.183-9-4.875c0-.124.009-.247.025-.368a8.284 8.284 0 0 0 1.897 1.384C5.81 19.914 8.315 20.25 11 20.25h1Z"/></svg>
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              viewBox="0 0 24 24"
+              fill="currentColor"
+              aria-hidden="true"
+            >
+              <path
+                d="M21 6.375c0 2.692-4.03 4.875-9 4.875S3 9.067 3 6.375 7.03 1.5 12 1.5s9 2.183 9 4.875Z"
+              />
+              <path
+                d="M12 12.75c2.685 0 5.19-.586 7.078-1.609a8.283 8.283 0 0 0 1.897-1.384c.016.121.025.244.025.368C21 12.817 16.97 15 12 15s-9-2.183-9-4.875c0-.124.009-.247.025-.368a8.285 8.285 0 0 0 1.897 1.384C5.81 12.164 8.315 12.75 11 12.75h1Z"
+              />
+              <path
+                d="M12 16.5c2.685 0 5.19-.586 7.078-1.609a8.282 8.282 0 0 0 1.897-1.384c.016.121.025.244.025.368 0 2.692-4.03 4.875-9 4.875s-9-2.183-9-4.875c0-.124.009-.247.025-.368a8.284 8.284 0 0 0 1.897 1.384C5.81 15.914 8.315 16.5 11 16.5h1Z"
+              />
+              <path
+                d="M12 20.25c2.685 0 5.19-.586 7.078-1.609a8.282 8.282 0 0 0 1.897-1.384c.016.121.025.244.025.368 0 2.692-4.03 4.875-9 4.875s-9-2.183-9-4.875c0-.124.009-.247.025-.368a8.284 8.284 0 0 0 1.897 1.384C5.81 19.914 8.315 20.25 11 20.25h1Z"
+              />
+            </svg>
             Almacenamiento
           </a>
         </li>
         <li class="bottom-nav-item" role="listitem">
           <a href="#">
-            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M11.078 2.25c-.917 0-1.699.663-1.85 1.567L9.05 4.889c-.02.12-.115.26-.297.348a7.493 7.493 0 0 0-.986.57c-.166.115-.334.126-.45.083L6.3 5.508a1.875 1.875 0 0 0-2.282.819l-.922 1.597a1.875 1.875 0 0 0 .432 2.385l.84.692c.095.078.17.229.154.43a7.598 7.598 0 0 0 0 1.139c.015.2-.059.352-.153.43l-.841.692a1.875 1.875 0 0 0-.432 2.385l.922 1.597a1.875 1.875 0 0 0 2.282.818l1.019-.382c.115-.043.283-.031.45.082.312.214.641.405.985.57.182.088.277.228.297.35l.178 1.071c.151.904.933 1.567 1.85 1.567h1.844c.916 0 1.699-.663 1.85-1.567l.178-1.072c.02-.12.114-.26.297-.349.344-.165.673-.356.985-.57.167-.114.335-.125.45-.082l1.02.382a1.875 1.875 0 0 0 2.28-.819l.923-1.597a1.875 1.875 0 0 0-.432-2.385l-.84-.692c-.095-.078-.17-.229-.154-.43a7.614 7.614 0 0 0 0-1.139c-.016-.2.059-.352.153-.43l.84-.692c.708-.582.891-1.59.433-2.385l-.922-1.597a1.875 1.875 0 0 0-2.282-.818l-1.02.382c-.114.043-.282.031-.449-.083a7.49 7.49 0 0 0-.985-.57c-.183-.087-.277-.227-.297-.348l-.179-1.072a1.875 1.875 0 0 0-1.85-1.567h-1.843ZM12 15.75a3.75 3.75 0 1 0 0-7.5 3.75 3.75 0 0 0 0 7.5Z" clip-rule="evenodd"/></svg>
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              viewBox="0 0 24 24"
+              fill="currentColor"
+              aria-hidden="true"
+            >
+              <path
+                fill-rule="evenodd"
+                d="M11.078 2.25c-.917 0-1.699.663-1.85 1.567L9.05 4.889c-.02.12-.115.26-.297.348a7.493 7.493 0 0 0-.986.57c-.166.115-.334.126-.45.083L6.3 5.508a1.875 1.875 0 0 0-2.282.819l-.922 1.597a1.875 1.875 0 0 0 .432 2.385l.84.692c.095.078.17.229.154.43a7.598 7.598 0 0 0 0 1.139c.015.2-.059.352-.153.43l-.841.692a1.875 1.875 0 0 0-.432 2.385l.922 1.597a1.875 1.875 0 0 0 2.282.818l1.019-.382c.115-.043.283-.031.45.082.312.214.641.405.985.57.182.088.277.228.297.35l.178 1.071c.151.904.933 1.567 1.85 1.567h1.844c.916 0 1.699-.663 1.85-1.567l.178-1.072c.02-.12.114-.26.297-.349.344-.165.673-.356.985-.57.167-.114.335-.125.45-.082l1.02.382a1.875 1.875 0 0 0 2.28-.819l.923-1.597a1.875 1.875 0 0 0-.432-2.385l-.84-.692c-.095-.078-.17-.229-.154-.43a7.614 7.614 0 0 0 0-1.139c-.016-.2.059-.352.153-.43l.84-.692c.708-.582.891-1.59.433-2.385l-.922-1.597a1.875 1.875 0 0 0-2.282-.818l-1.02.382c-.114.043-.282.031-.449-.083a7.49 7.49 0 0 0-.985-.57c-.183-.087-.277-.227-.297-.348l-.179-1.072a1.875 1.875 0 0 0-1.85-1.567h-1.843ZM12 15.75a3.75 3.75 0 1 0 0-7.5 3.75 3.75 0 0 0 0 7.5Z"
+                clip-rule="evenodd"
+              />
+            </svg>
             Configuración
           </a>
         </li>
