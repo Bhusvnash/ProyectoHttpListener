@@ -1,3 +1,45 @@
-.VS
-bin/
-obj/        
+## Build results
+[Dd]ebug/
+[Dd]ebugPublic/
+[Rr]elease/
+[Re]leases/
+x64/
+x86/
+[Aa][Rr][Mm]/
+[Aa][Rr][Mm]64/
+bld/
+[Bb]in/
+[Oo]bj/
+[Log]s/
+[Log]/
+
+## Visual Studio cache and settings
+.vs/
+# User-specific files
+*.user
+*.userosscache
+*.sln.docstates
+
+## Mono Auto Generated Files
+mono_crash.*
+
+## NuGet Packages
+*.nupkg
+# NuGet Symbol Packages
+*.snupkg
+# The packages folder can be ignored as of NuGet 3.0+
+**/packages/
+# unless Nuget.exe file is stored in it
+!**/packages/build/
+
+## Ryder / JetBrains
+.idea/
+*.sln.iml
+
+## OS-specific files
+.DS_Store
+Thumbs.db
+
+## Project-specific dynamic directories
+downloads/
+media/
