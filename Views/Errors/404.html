@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="es" data-bs-theme="dark">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="Página no encontrada - Mi Servidor de música local" />
+    <title>Mi Servidor · No encontrado (404)</title>
+
+    <!-- Bootstrap CSS 5.3 -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"
+    />
+    <!-- Bootstrap Icons -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
+      rel="stylesheet"
+    />
+    <!-- Custom styles -->
+    <link rel="stylesheet" href="../css/style.css" />
+  </head>
+
+  <body>
+    <div class="error-layout">
+
+      <!-- Header -->
+      <header class="error-header" role="banner">
+        <div class="error-header-logo">
+          <div class="sidebar-logo-icon" style="width:32px;height:32px;font-size:15px;" aria-hidden="true">
+            <i class="bi bi-music-note-beamed text-dark fw-bold"></i>
+          </div>
+          <div class="sidebar-logo-text">
+            <strong style="font-size:13px;">Mi Servidor</strong>
+            <span style="font-size:11px;">Moto E21</span>
+          </div>
+        </div>
+        <a href="/index" class="btn-primary-custom" style="padding:8px 16px;font-size:13px;" aria-label="Volver al inicio">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor" width="14" height="14" aria-hidden="true">
+            <path fill-rule="evenodd" d="M9.293 2.293a1 1 0 0 1 1.414 0l7 7A1 1 0 0 1 17 11h-1v6a1 1 0 0 1-1 1h-2a1 1 0 0 1-1-1v-3a1 1 0 0 0-1-1H9a1 1 0 0 0-1 1v3a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1v-6H3a1 1 0 0 1-.707-1.707l7-7Z" clip-rule="evenodd"/>
+          </svg>
+          Inicio
+        </a>
+      </header>
+
+      <!-- Main error content -->
+      <main class="error-main" role="main" style="position:relative;">
+
+        <!-- Background number -->
+        <span class="error-code" aria-hidden="true">404</span>
+
+        <div class="error-content">
+          <div class="error-icon" aria-hidden="true">🎵</div>
+          <h1 class="error-title">Canción no encontrada</h1>
+          <p class="error-description">
+            La página o archivo que buscas no existe en el servidor.
+            Puede que la canción haya sido eliminada o la ruta sea incorrecta.
+          </p>
+
+          <!-- Request path info -->
+          <div style="
+            background: var(--color-bg-card);
+            border: 1px solid var(--color-border);
+            border-radius: 10px;
+            padding: 14px 18px;
+            max-width: 420px;
+            width: 100%;
+            text-align: left;
+            margin-top: 0.5rem;
+          " role="note" aria-label="Ruta solicitada">
+            <p style="font-size:12px;font-weight:700;color:var(--color-text-secondary);margin-bottom:6px;display:flex;align-items:center;gap:6px;">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" fill="currentColor" width="13" height="13" aria-hidden="true">
+                <path fill-rule="evenodd" d="M15 8A7 7 0 1 1 1 8a7 7 0 0 1 14 0ZM9 5a1 1 0 1 1-2 0 1 1 0 0 1 2 0ZM6.75 8a.75.75 0 0 0 0 1.5h.75v1.75a.75.75 0 0 0 1.5 0v-2.5A.75.75 0 0 0 8.25 8h-1.5Z" clip-rule="evenodd"/>
+              </svg>
+              Ruta solicitada
+            </p>
+            <p style="font-size:12px;color:var(--color-text-secondary);margin:0;font-family:monospace;">
+              HTTP 404 · Not Found<br/>
+              <span style="color:var(--color-text-muted);">{{REQUEST_PATH}}</span>
+            </p>
+          </div>
+
+          <div class="error-actions">
+            <a href="/index" class="btn-primary-custom" id="btn-error404-home" aria-label="Volver a la biblioteca">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor" width="14" height="14" aria-hidden="true">
+                <path fill-rule="evenodd" d="M9.293 2.293a1 1 0 0 1 1.414 0l7 7A1 1 0 0 1 17 11h-1v6a1 1 0 0 1-1 1h-2a1 1 0 0 1-1-1v-3a1 1 0 0 0-1-1H9a1 1 0 0 0-1 1v3a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1v-6H3a1 1 0 0 1-.707-1.707l7-7Z" clip-rule="evenodd"/>
+              </svg>
+              Ir a la biblioteca
+            </a>
+            <a href="/descargas" class="btn-outline-custom" id="btn-error404-download" aria-label="Descargar nueva canción">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor" width="14" height="14" aria-hidden="true">
+                <path fill-rule="evenodd" d="M10 3a.75.75 0 0 1 .75.75v10.19l3.22-3.22a.75.75 0 1 1 1.06 1.06l-4.5 4.5a.75.75 0 0 1-1.06 0l-4.5-4.5a.75.75 0 1 1 1.06-1.06l3.22 3.22V3.75A.75.75 0 0 1 10 3Z" clip-rule="evenodd"/>
+              </svg>
+              Descargar canción
+            </a>
+          </div>
+
+          <!-- Quick links -->
+          <div style="margin-top:1.5rem;text-align:center;">
+            <p style="font-size:11px;color:var(--color-text-muted);margin-bottom:10px;">Rutas disponibles</p>
+            <div style="display:flex;gap:8px;flex-wrap:wrap;justify-content:center;">
+              <a href="/index"      style="font-size:11px;font-family:monospace;color:var(--color-primary);background:rgba(29,185,84,0.08);border:1px solid rgba(29,185,84,0.2);border-radius:6px;padding:4px 10px;text-decoration:none;">GET /</a>
+              <a href="/descargas" style="font-size:11px;font-family:monospace;color:var(--color-primary);background:rgba(29,185,84,0.08);border:1px solid rgba(29,185,84,0.2);border-radius:6px;padding:4px 10px;text-decoration:none;">POST /descargar</a>
+              <span            style="font-size:11px;font-family:monospace;color:var(--color-text-muted);background:var(--color-bg-card);border:1px solid var(--color-border);border-radius:6px;padding:4px 10px;">GET /play/{cancion}</span>
+              <span            style="font-size:11px;font-family:monospace;color:var(--color-text-muted);background:var(--color-bg-card);border:1px solid var(--color-border);border-radius:6px;padding:4px 10px;">GET /thumb/{cancion}</span>
+            </div>
+          </div>
+        </div>
+
+      </main>
+
+      <!-- Footer minimal -->
+      <footer style="padding:1rem;text-align:center;font-size:11px;color:var(--color-text-muted);border-top:1px solid var(--color-border);" role="contentinfo">
+        Mi Servidor · Moto E21 · Puerto 8000
+      </footer>
+
+    </div>
+
+    <!-- Bootstrap JS -->
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+      crossorigin="anonymous"
+    ></script>
+  </body>
+</html>

@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="es" data-bs-theme="dark">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="Error interno del servidor - Mi Servidor de música local" />
+    <title>Mi Servidor · Error 500</title>
+
+    <!-- Bootstrap CSS 5.3 -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"
+    />
+    <!-- Bootstrap Icons -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
+      rel="stylesheet"
+    />
+    <!-- Custom styles -->
+    <link rel="stylesheet" href="../css/style.css" />
+  </head>
+
+  <body>
+    <div class="error-layout">
+
+      <!-- Header -->
+      <header class="error-header" role="banner">
+        <div class="error-header-logo">
+          <div class="sidebar-logo-icon" style="width:32px;height:32px;font-size:15px;" aria-hidden="true">
+            <i class="bi bi-music-note-beamed text-dark fw-bold"></i>
+          </div>
+          <div class="sidebar-logo-text">
+            <strong style="font-size:13px;">Mi Servidor</strong>
+            <span style="font-size:11px;">Moto E21</span>
+          </div>
+        </div>
+        <a href="/index" class="btn-primary-custom" style="padding:8px 16px;font-size:13px;" aria-label="Volver al inicio">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor" width="14" height="14" aria-hidden="true">
+            <path fill-rule="evenodd" d="M9.293 2.293a1 1 0 0 1 1.414 0l7 7A1 1 0 0 1 17 11h-1v6a1 1 0 0 1-1 1h-2a1 1 0 0 1-1-1v-3a1 1 0 0 0-1-1H9a1 1 0 0 0-1 1v3a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1v-6H3a1 1 0 0 1-.707-1.707l7-7Z" clip-rule="evenodd"/>
+          </svg>
+          Inicio
+        </a>
+      </header>
+
+      <!-- Main error content -->
+      <main class="error-main" role="main" style="position:relative;">
+
+        <!-- Background number -->
+        <span class="error-code" aria-hidden="true">500</span>
+
+        <div class="error-content">
+          <div class="error-icon" aria-hidden="true">⚙️</div>
+          <h1 class="error-title">Error interno del servidor</h1>
+          <p class="error-description">
+            Algo salió mal en el servidor. El proceso Python encontró un error inesperado.
+            Revisa los logs de la consola para más detalles.
+          </p>
+
+          <!-- Error details box -->
+          <div style="
+            background: rgba(224, 82, 96, 0.08);
+            border: 1px solid rgba(224, 82, 96, 0.3);
+            border-radius: 10px;
+            padding: 14px 18px;
+            max-width: 420px;
+            width: 100%;
+            text-align: left;
+            margin-top: 0.5rem;
+          " role="alert" aria-label="Detalles del error">
+            <p style="font-size:12px;font-weight:700;color:#e05260;margin-bottom:6px;display:flex;align-items:center;gap:6px;">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" fill="currentColor" width="13" height="13" aria-hidden="true">
+                <path fill-rule="evenodd" d="M6.701 2.25c.577-1 2.02-1 2.598 0l5.196 9a1.5 1.5 0 0 1-1.299 2.25H2.804a1.5 1.5 0 0 1-1.3-2.25l5.197-9ZM8 4a.75.75 0 0 1 .75.75v3a.75.75 0 1 1-1.5 0v-3A.75.75 0 0 1 8 4Zm0 8a1 1 0 1 0 0-2 1 1 0 0 0 0 2Z" clip-rule="evenodd"/>
+              </svg>
+              Detalles del error
+            </p>
+            <p style="font-size:12px;color:var(--color-text-secondary);margin:0;font-family:monospace;line-height:1.6;">
+              HTTP 500 · Internal Server Error<br/>
+              <span style="color:var(--color-text-muted);">{{ERROR_MESSAGE}}</span>
+            </p>
+          </div>
+
+          <div class="error-actions">
+            <a href="/index" class="btn-primary-custom" id="btn-error500-home" aria-label="Volver a la biblioteca">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor" width="14" height="14" aria-hidden="true">
+                <path fill-rule="evenodd" d="M9.293 2.293a1 1 0 0 1 1.414 0l7 7A1 1 0 0 1 17 11h-1v6a1 1 0 0 1-1 1h-2a1 1 0 0 1-1-1v-3a1 1 0 0 0-1-1H9a1 1 0 0 0-1 1v3a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1v-6H3a1 1 0 0 1-.707-1.707l7-7Z" clip-rule="evenodd"/>
+              </svg>
+              Ir a la biblioteca
+            </a>
+            <button class="btn-outline-custom" id="btn-error500-retry" onclick="window.location.reload()" aria-label="Reintentar la solicitud">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor" width="14" height="14" aria-hidden="true">
+                <path fill-rule="evenodd" d="M15.312 11.424a5.5 5.5 0 0 1-9.201 2.466l-.312-.311h2.433a.75.75 0 0 0 0-1.5H3.989a.75.75 0 0 0-.75.75v4.242a.75.75 0 0 0 1.5 0v-2.43l.31.31a7 7 0 0 0 11.712-3.138.75.75 0 0 0-1.449-.39Zm1.23-3.723a.75.75 0 0 0 .219-.53V2.929a.75.75 0 0 0-1.5 0V5.36l-.31-.31A7 7 0 0 0 3.239 8.188a.75.75 0 1 0 1.448.389A5.5 5.5 0 0 1 13.89 6.11l.311.31h-2.432a.75.75 0 0 0 0 1.5h4.243a.75.75 0 0 0 .53-.219Z" clip-rule="evenodd"/>
+              </svg>
+              Reintentar
+            </button>
+          </div>
+
+          <!-- Server status tip -->
+          <p style="font-size:11px;color:var(--color-text-muted);margin-top:1.5rem;max-width:320px;text-align:center;line-height:1.6;">
+            Si el error persiste, verifica que el servidor Python sigue corriendo en Termux<br/>
+            <code style="font-size:11px;color:var(--color-primary);">python server.py</code>
+          </p>
+        </div>
+
+      </main>
+
+      <!-- Footer minimal -->
+      <footer style="padding:1rem;text-align:center;font-size:11px;color:var(--color-text-muted);border-top:1px solid var(--color-border);" role="contentinfo">
+        Mi Servidor · Moto E21 · Puerto 8000
+      </footer>
+
+    </div>
+
+    <!-- Bootstrap JS -->
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+      crossorigin="anonymous"
+    ></script>
+  </body>
+</html>
